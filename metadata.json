@@ -1,0 +1,6 @@
+{
+  "name": "About Me",
+  "description": "A clean, elegant single-page personal About Me card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
